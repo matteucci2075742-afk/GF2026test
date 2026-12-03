@@ -4,3 +4,17 @@
 .Label-style {
     font-size: 50px;
 }
+
+.Button {
+    align-self: center;
+    background-color: rgb(213, 129, 217);
+    width: 758px;
+    font-size: 48px;
+}
+
+.Button:hover {
+    align-self: center;
+    background-color: rgb(80, 0, 84);
+    width: 758px;
+    font-size: 48px;
+}

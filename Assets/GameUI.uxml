@@ -1,6 +1,14 @@
 <ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
     <Style src="project://database/Assets/UI%20Toolkit/GameUIStyles.uss?fileID=7433441132597879392&amp;guid=d9817ee3e9450ae499bf03cf9b201a25&amp;type=3#GameUIStyles"/>
-    <ui:VisualElement style="flex-grow: 1; position: absolute; width: 1920px; height: 100px; background-color: rgba(150, 255, 215, 0.573);"/>
-    <ui:Label text="Label" name="crop-label-text" style="font-size: 40px; left: 1240px;"/>
-    <ui:Label text="Label" name="score-text-label" class="Label-style" style="top: -59px;"/>
+    <ui:VisualElement style="flex-grow: 1; background-size: 100px 100px; position: absolute; top: -84px;">
+        <ui:VisualElement name="heart-empty" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20vuota.png?fileID=2800000&amp;guid=9c65136ca29253d4389fc577a310e79b&amp;type=3#stella vuota&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 100px; left: -6px;"/>
+        <ui:VisualElement name="heart-empty" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20vuota.png?fileID=2800000&amp;guid=9c65136ca29253d4389fc577a310e79b&amp;type=3#stella vuota&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 104px; left: 126px;"/>
+        <ui:VisualElement name="heart-empty" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20vuota.png?fileID=2800000&amp;guid=9c65136ca29253d4389fc577a310e79b&amp;type=3#stella vuota&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 104px; left: 252px;"/>
+        <ui:VisualElement name="heart-image" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20piena.png?fileID=2800000&amp;guid=a0d8620a1b135934aa57ae3a2aa16089&amp;type=3#stella piena&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 100px; left: -6px;"/>
+        <ui:VisualElement name="heart-image" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20piena.png?fileID=2800000&amp;guid=a0d8620a1b135934aa57ae3a2aa16089&amp;type=3#stella piena&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 104px; left: 126px;"/>
+        <ui:VisualElement name="heart-image" style="flex-grow: 1; background-image: url(&quot;project://database/Assets/stella%20piena.png?fileID=2800000&amp;guid=a0d8620a1b135934aa57ae3a2aa16089&amp;type=3#stella piena&quot;); background-size: 100px 100px; position: absolute; width: 150px; height: 150px; top: 104px; left: 252px;"/>
+    </ui:VisualElement>
+    <ui:VisualElement style="flex-grow: 1; left: 1200px; width: 433px; height: 109px; top: 792px;">
+        <ui:Label text="Press R to Reload" style="font-size: 36px;"/>
+    </ui:VisualElement>
 </ui:UXML>
